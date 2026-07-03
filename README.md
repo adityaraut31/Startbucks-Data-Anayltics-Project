@@ -108,6 +108,6 @@ Aditya Raut
 
 Data Analyst | Excel | SQL | Power BI | Python
 
-screenshot
+Project Screenshot
 <img width="1157" height="652" alt="Screenshot 2026-07-03 195327" src="https://github.com/user-attachments/assets/71886798-98b5-4170-8838-40ed518ff5ee" />
 
